@@ -1,0 +1,15 @@
+{
+  "id": "procedural-city-sim",
+  "title": "Procedural City Sim",
+  "description": "Roam a freshly generated 3D city of autonomous citizens commuting, working, eating, and improvising their daily routines—and talk to anyone to inspect their full live schedule.",
+  "tags": ["Simulation", "Procedural", "Sandbox"],
+  "category": "roblox-game",
+  "status": "playable",
+  "players": "1–8",
+  "readme": "COGNOTIK.md",
+  "author": "SimiaCryptus",
+  "order": 9,
+  "section": "games",
+  "icon": "PC",
+  "launchLabel": "Explore Procedural City Sim"
+}
